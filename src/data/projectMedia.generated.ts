@@ -20,19 +20,19 @@ export const projectMedia: Record<string, ProjectMedia> = {
     ]
   },
   "borderpulse": {
-    "cover": "/images/projects/borderpulse/cover.png",
+    "cover": "/images/projects/borderpulse/cover.webp",
     "screenshots": [
-      "/images/projects/borderpulse/1.png",
-      "/images/projects/borderpulse/2.png"
+      "/images/projects/borderpulse/1.webp",
+      "/images/projects/borderpulse/2.webp"
     ],
     "videos": [
       "/videos/projects/borderpulse/1.mp4"
     ]
   },
   "borderpulse-mobile": {
-    "cover": "/images/projects/borderpulse-mobile/cover.png",
+    "cover": "/images/projects/borderpulse-mobile/cover.webp",
     "screenshots": [
-      "/images/projects/borderpulse-mobile/1.png"
+      "/images/projects/borderpulse-mobile/1.webp"
     ],
     "videos": [
       "/videos/projects/borderpulse-mobile/1.mp4"
@@ -49,6 +49,13 @@ export const projectMedia: Record<string, ProjectMedia> = {
       "/videos/projects/bracabudget/2.mp4"
     ]
   },
+  "charlie": {
+    "cover": "/images/projects/charlie/cover.webp",
+    "screenshots": [
+      "/images/projects/charlie/1.webp"
+    ],
+    "videos": []
+  },
   "cmdgui": {
     "cover": "/images/projects/cmdgui/cover.png",
     "screenshots": [
@@ -61,14 +68,36 @@ export const projectMedia: Record<string, ProjectMedia> = {
   "homelab": {
     "cover": "/images/projects/homelab/cover.png",
     "screenshots": [
-      "/images/projects/homelab/2.png",
       "/images/projects/homelab/3.png"
+    ],
+    "videos": []
+  },
+  "opentennis": {
+    "cover": "/images/projects/opentennis/cover.webp",
+    "screenshots": [
+      "/images/projects/opentennis/1.webp"
+    ],
+    "videos": []
+  },
+  "presente": {
+    "cover": "/images/projects/presente/cover.webp",
+    "screenshots": [
+      "/images/projects/presente/1.webp",
+      "/images/projects/presente/2.webp"
     ],
     "videos": []
   },
   "simpleports": {
     "cover": "/images/projects/simpleports/cover.png",
     "screenshots": [],
+    "videos": []
+  },
+  "terson": {
+    "cover": "/images/projects/terson/cover.webp",
+    "screenshots": [
+      "/images/projects/terson/1.webp",
+      "/images/projects/terson/2.webp"
+    ],
     "videos": []
   }
 };

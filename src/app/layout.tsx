@@ -14,7 +14,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Luis Mario Bracamontes | Software Engineer",
   description:
-    "Full-stack software engineer specializing in cloud, secure APIs, and practical tools. Portfolio showcasing BorderPulse, cmdgui, BracaBudget, and more.",
+    "Full-stack software engineer specializing in cloud, secure APIs, and practical tools. Portfolio showcasing CronoBorder, Presente, OpenTennis, BracaBudget, and more.",
   keywords: [
     "software engineer",
     "full-stack developer",

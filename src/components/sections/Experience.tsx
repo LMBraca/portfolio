@@ -42,23 +42,27 @@ export default function Experience() {
                     </div>
                     <div className="text-right text-sm text-neutral-500 dark:text-neutral-500">
                       <p>{job.period}</p>
-                      <p className="text-xs text-neutral-400 dark:text-neutral-600">
-                        {job.location}
-                      </p>
+                      {job.location && (
+                        <p className="text-xs text-neutral-400 dark:text-neutral-600">
+                          {job.location}
+                        </p>
+                      )}
                     </div>
                   </div>
 
-                  <ul className="mt-4 space-y-2">
-                    {job.bullets[lang].map((bullet, j) => (
-                      <li
-                        key={j}
-                        className="flex gap-3 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
-                      >
-                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-neutral-400 dark:bg-neutral-600" />
-                        {bullet}
-                      </li>
-                    ))}
-                  </ul>
+                  {job.bullets[lang].length > 0 && (
+                    <ul className="mt-4 space-y-2">
+                      {job.bullets[lang].map((bullet, j) => (
+                        <li
+                          key={j}
+                          className="flex gap-3 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                        >
+                          <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-neutral-400 dark:bg-neutral-600" />
+                          {bullet}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </div>
             </ScrollReveal>

@@ -1,13 +1,20 @@
 export interface Experience {
   company: string;
   industry: { en: string; es: string };
-  location: string;
+  location?: string;
   role: { en: string; es: string };
   period: string;
   bullets: { en: string[]; es: string[] };
 }
 
 export const experience: Experience[] = [
+  {
+    company: "Trimble",
+    industry: { en: "Construction & Geospatial Technology", es: "Tecnología para Construcción y Geoespacial" },
+    role: { en: "AI Software Engineer", es: "Ingeniero de Software de IA" },
+    period: "Jun 2026 – Present",
+    bullets: { en: [], es: [] },
+  },
   {
     company: "Avant Leap",
     industry: { en: "AECO Technology Consulting", es: "Consultoría Tecnológica AECO" },
@@ -16,16 +23,22 @@ export const experience: Experience[] = [
     period: "Jul 2023 – Present",
     bullets: {
       en: [
+        "Develop Revit add-ins in C# / .NET (WPF), with one shared codebase that builds for Revit 2023 to 2027 and more than 400 automated tests",
+        "Rebuilt the product, solution, and case study pages of the company website on a block-based CMS (Next.js, TypeScript, PostgreSQL)",
+        "Extended the AI backend for RedLine with an Autodesk Construction Cloud integration and image input for its chat endpoint",
         "Tested AI applications (Mirar, Andiamo, Clash Detection, 4D Simulation, Object Visualizer), strengthening expertise in AI integration and LLM applications",
         "Served as technical liaison for customer support, translating business needs into technical specifications",
-        "Delivered bug fixes and feature enhancements",
+        "Delivered bug fixes and feature enhancements across Angular / TypeScript web interfaces and back-end services",
         "Implemented business process automation to streamline workflows and improve operational efficiency",
         "Developed Digital Twin solutions using Microsoft Azure, SharePoint, Autodesk Construction Cloud (ACC), and ACC Forge APIs",
       ],
       es: [
+        "Desarrollo add-ins de Revit en C# / .NET (WPF), con una sola base de código que compila para Revit 2023 a 2027 y más de 400 pruebas automatizadas",
+        "Reconstruí las páginas de productos, soluciones y casos de estudio del sitio de la empresa sobre un CMS de bloques (Next.js, TypeScript, PostgreSQL)",
+        "Amplié el backend de IA de RedLine con una integración a Autodesk Construction Cloud y entrada de imágenes en su endpoint de chat",
         "Probé aplicaciones de IA (Mirar, Andiamo, Clash Detection, 4D Simulation, Object Visualizer), fortaleciendo experiencia en integración de IA y aplicaciones LLM",
         "Serví como enlace técnico para soporte al cliente, traduciendo necesidades de negocio a especificaciones técnicas",
-        "Entregué correcciones de bugs y mejoras de funcionalidades",
+        "Entregué correcciones de bugs y mejoras de funcionalidades en interfaces web con Angular / TypeScript y servicios back-end",
         "Implementé automatización de procesos de negocio para optimizar flujos de trabajo y mejorar eficiencia operativa",
         "Desarrollé soluciones de Digital Twin usando Microsoft Azure, SharePoint, Autodesk Construction Cloud (ACC) y APIs de ACC Forge",
       ],

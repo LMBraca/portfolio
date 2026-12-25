@@ -21,8 +21,8 @@ const translations = {
     },
     about: {
       title: "About",
-      p1: "I'm a software engineer with three years of experience building full-stack applications, cloud services, and APIs. I work primarily in JavaScript/TypeScript, C#, and Python, with experience in SQL, digital twins, and automation.",
-      p2: "My projects range from data pipelines and mobile apps to homelab infrastructure and developer tools. Recent examples include a wait-time predictor for US–Mexico border commuters and a terminal interface for browsing CLI commands.",
+      p1: "I'm an AI Software Engineer at Trimble with three years of experience building full-stack applications, cloud services, and APIs. I work primarily in JavaScript/TypeScript, C#, and Python, with experience in SQL, digital twins, and automation.",
+      p2: "My projects range from data pipelines and mobile apps to homelab infrastructure and developer tools. Recent examples include CronoBorder, a wait-time predictor for US–Mexico border commuters, and Presente, an attendance app for businesses in Mexico.",
       p3: "I hold a Bachelor's in Computer Science from CETYS Universidad. My professional experience covers AECO technology consulting, medical technology, fleet tracking, and semiconductor manufacturing.",
     },
     skills: {
@@ -93,8 +93,8 @@ const translations = {
     },
     about: {
       title: "Acerca de mí",
-      p1: "Soy ingeniero de software con tres años de experiencia construyendo aplicaciones full-stack, servicios en la nube y APIs. Trabajo principalmente con JavaScript/TypeScript, C# y Python, con experiencia en SQL, digital twins y automatización.",
-      p2: "Mis proyectos abarcan desde pipelines de datos y apps móviles hasta infraestructura de homelab y herramientas para desarrolladores. Algunos ejemplos recientes incluyen un predictor de tiempos de espera para quienes cruzan la frontera entre EE.UU. y México, y una interfaz de terminal para explorar comandos CLI.",
+      p1: "Soy ingeniero de software de IA en Trimble, con tres años de experiencia construyendo aplicaciones full-stack, servicios en la nube y APIs. Trabajo principalmente con JavaScript/TypeScript, C# y Python, con experiencia en SQL, digital twins y automatización.",
+      p2: "Mis proyectos abarcan desde pipelines de datos y apps móviles hasta infraestructura de homelab y herramientas para desarrolladores. Algunos ejemplos recientes son CronoBorder, un predictor de tiempos de espera para quienes cruzan la frontera entre EE.UU. y México, y Presente, una app de asistencia para empresas en México.",
       p3: "Tengo una Ingeniería en Ciencias Computacionales de CETYS Universidad. Mi experiencia profesional cubre consultoría tecnológica AECO, tecnología médica, rastreo de flotas y manufactura de semiconductores.",
     },
     skills: {
